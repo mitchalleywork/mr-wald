@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320">
+  <defs>
+    <linearGradient id="paint" x2=".2" y2="1">
+      <stop stop-color="#ff8069"/><stop offset=".7" stop-color="#d9454e"/><stop offset="1" stop-color="#a7354e"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".85" y2="1">
+      <stop stop-color="#273c63"/><stop offset="1" stop-color="#87b5dc"/>
+    </linearGradient>
+    <g id="gondola" stroke="#253758" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+      <path fill="none" d="m-5-1 21 11q7 5 0 10L0 31v11M-8-4 10 5" stroke-width="5"/>
+      <path fill="#344769" d="M-26 43v-6h52v6"/>
+      <path fill="url(#paint)" d="M-35 45Q0 40 35 45C46 53 49 91 37 103Q0 112-37 103C-49 91-46 53-35 45Z"/>
+      <path fill="#a63049" stroke="none" d="M-24 46Q-34 78-23 104L-35 102Q-50 78-34 46Z"/>
+      <path fill="url(#glass)" d="M-35 55h70q4 10 3 23h-76q-1-13 3-23Z"/>
+      <path fill="#abc5de" stroke="none" d="m14 57-14 19h8l14-19Zm14 0L14 76h2l15-19Z"/>
+      <path d="M-23 56v22M3 56v21m22-21v21"/>
+      <path d="M-41 49q-5-8 6-10 5-6 17-4 11-6 26 0 12-4 21 2 16-1 13 12-9-2-15 1-16-4-31 0-15-3-22 1Z" fill="#ebf3ff" stroke-width="2.5"/>
+      <path d="M-28 89h10m35 0h10M-5 89H6m-5-5v10" stroke="#ffe4af" stroke-width="3"/>
+      <path fill="none" d="M-29 106q14 7 57 0" stroke-width="4"/>
+    </g>
+  </defs>
+  <path d="M-12 2Q225 125 563 262" stroke="#293b61" stroke-width="3.5" fill="none"/>
+  <use href="#gondola" transform="translate(137 76) rotate(-4)"/>
+</svg>

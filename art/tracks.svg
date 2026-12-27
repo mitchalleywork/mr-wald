@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 275">
+  <defs>
+    <g id="paw">
+      <path d="M-14 3C-10-8 3-10 9-3Q20 6 18 14C15 21 6 15 0 16Q-22 22-14 3Z"/>
+      <ellipse cx="-21" cy="-6" rx="5.1" ry="7.5" transform="rotate(-22 -21 -6)"/>
+      <ellipse cx="-8" cy="-18" rx="5.5" ry="8.4" transform="rotate(-8 -8 -18)"/>
+      <ellipse cx="7" cy="-18" rx="5.2" ry="8.5" transform="rotate(10 7 -18)"/>
+      <ellipse cx="21" cy="-6" rx="5.1" ry="7.5" transform="rotate(24 21 -6)"/>
+    </g>
+    <g id="trail">
+      <use href="#paw" transform="translate(39 29) rotate(-64) scale(.46)"/>
+      <use href="#paw" transform="translate(103 30) rotate(-74) scale(.56)"/>
+      <use href="#paw" transform="translate(151 72) rotate(-70) scale(.64)"/>
+      <use href="#paw" transform="translate(233 72) rotate(-55) scale(.73)"/>
+      <use href="#paw" transform="translate(274 143) rotate(-47) scale(.85)"/>
+      <use href="#paw" transform="translate(366 157) rotate(-56)"/>
+      <use href="#paw" transform="translate(399 255) rotate(-31) scale(1.15)"/>
+    </g>
+  </defs>
+  <use href="#trail" fill="#fff" y="4"/>
+  <use href="#trail" fill="#789dcb" opacity=".6"/>
+  <use href="#trail" fill="#a9c6e7" y="2"/>
+</svg>

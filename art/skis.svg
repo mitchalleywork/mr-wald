@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 300">
+  <defs>
+    <linearGradient id="edge">
+      <stop stop-color="#fff1c4"/><stop offset="1" stop-color="#fac071"/>
+    </linearGradient>
+    <g id="ski">
+      <path fill="#3d4166" d="M-18-3Q-9-178-19-225Q-23-252-7-271Q-1-275 6-268Q19-250 16-222Q11-161 16-3Z"/>
+      <path fill="currentColor" stroke="url(#edge)" stroke-width="3" d="M-12-5Q-5-163-12-224Q-15-253 0-266Q17-252 16-224Q11-156 17-5Z"/>
+      <path fill="#fff0cd" d="m-11-231 13 17 14-17-1 14-13 16-12-16ZM-9-196l11 14 12-15-1 11-11 14-10-13ZM-8-163H13V-157H-8Z"/>
+      <path fill="#263453" d="M-12-126H16L17-86H-13ZM-11-69H16V-54H-11Z"/>
+      <path fill="#6886a5" d="M-13-117H14V-102H-13ZM-12-67H16V-62H-12Z"/>
+      <path fill="#ebf6ff" d="M-15-118Q-22-132-9-129Q24-141 17-119ZM-12-235Q-8-299 15-250Q-7-270-12-235Z"/>
+    </g>
+    <g id="pole" fill="#243856">
+      <path stroke="#324b68" stroke-width="4" d="M0-4V-164"/>
+      <rect x="-5" y="-209" width="11" height="50" rx="4"/>
+      <path stroke="#243856" stroke-width="3" d="M4-204Q36-160 20-156Q8-153 5-173" fill="none"/>
+      <ellipse cy="-19" rx="16" ry="4"/>
+      <path stroke="#eb925e" stroke-width="4" d="M-4-170H5"/>
+    </g>
+  </defs>
+  <path fill="#9ab4db" d="M6 267Q124 227 256 286L93 281Z"/>
+  <use href="#pole" transform="translate(56 267) rotate(-14)"/>
+  <use href="#ski" transform="translate(70 273) rotate(20)" color="#218397"/>
+  <use href="#ski" transform="translate(155 271) rotate(-17)" color="#db5054"/>
+  <use href="#pole" transform="translate(157 275) rotate(22)"/>
+  <path fill="#f5f8ff" d="M0 260Q48 239 87 258C108 255 113 262 129 260Q164 243 225 277Q147 260 96 273Q51 253 0 260Z"/>
+  <path fill="#cadcf8" d="M34 258Q107 258 117 277Q66 262 34 258Z"/>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 394 310">
+  <defs>
+    <linearGradient id="roof" x2=".14" y2="1">
+      <stop stop-color="#fff0df"/><stop offset=".6" stop-color="#d9e7ff"/><stop offset="1" stop-color="#92aad6"/>
+    </linearGradient>
+    <linearGradient id="glass" x2="0" y2="1">
+      <stop stop-color="#ff994e"/><stop offset="1" stop-color="#ffe895"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#ffaf38" stop-opacity=".77"/><stop offset="1" stop-color="#ff7b3f" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="wood" width="90" height="12" patternUnits="userSpaceOnUse">
+      <path fill="#5a3342" d="M0 0H90V12H0Z"/><path fill="#874b42" d="M0 1H90V4H0Z"/>
+    </pattern>
+    <g id="window">
+      <circle r="48" fill="url(#glow)"/>
+      <rect x="-19" y="-24" width="38" height="48" rx="1" fill="url(#glass)" stroke="#4a2b3a" stroke-width="5"/>
+      <path stroke="#9b4836" stroke-width="3" d="M0-24V24M-19-4H19"/>
+      <path stroke="#ffc871" stroke-width="3" d="M-14 22H15"/>
+      <path stroke="#422c3d" stroke-width="5" d="M-26 28H26"/>
+      <path stroke="#ffe8d6" stroke-linecap="round" stroke-width="6" d="M-24 26Q-6 22 24 26"/>
+    </g>
+    <g id="bulb">
+      <circle fill="url(#glow)" r="12"/>
+      <circle fill="#fff1a5" r="3.1"/>
+    </g>
+    <g id="lights">
+      <path d="M0 0Q36 24 76 0" stroke="#292c40" stroke-width="2.5" fill="none"/>
+      <use href="#bulb" x="5" y="4"/><use href="#bulb" x="20" y="10"/><use href="#bulb" x="36" y="13"/>
+      <use href="#bulb" x="54" y="11"/><use href="#bulb" x="71" y="4"/>
+    </g>
+  </defs>
+  <path fill="#f3edfc" opacity=".45" d="M251 96C242 76 279 66 246 55C188 38 267 19 253 0C287 24 213 39 266 48C302 58 251 80 258 96Z"/>
+  <path fill="#f5f7ff" opacity=".34" d="M253 103C207 73 258 71 219 52C161 32 239 20 230 8C246 25 196 28 229 45C279 69 215 74 253 103Z"/>
+  <path d="M0 285Q161 227 394 256C366 287 266 284 203 303Z" fill="#788dbd" opacity=".58"/>
+  <ellipse cx="186" cy="264" rx="173" ry="29" fill="url(#glow)"/>
+  <path d="m93 169 228-19 12 108-205 24Z" fill="#483141"/>
+  <path d="m198 188 135-15-1 86-135 21Z" fill="url(#wood)"/>
+  <path fill="#382e42" d="m192 210 143-12v-29l-132 9Zm132-13v66l12-5v-68Z"/>
+  <g transform="matrix(.86 -.11 0 .93 0 0)">
+    <use href="#window" x="288" y="274"/><use href="#window" x="345" y="274"/>
+  </g>
+  <path d="m52 162 78-68 89 80v105l-169-5Z" fill="url(#wood)" stroke="#412d41" stroke-width="5"/>
+  <path d="M46 175h177v13H46Zm74-68h13v72h-13ZM46 173h12v110H46Zm161 0h13v106h-13Z" fill="#3d2a3c"/>
+  <use href="#window" transform="translate(129 148) scale(.72 .78)"/>
+  <use href="#window" transform="translate(88 230) scale(.93)"/>
+  <use href="#window" transform="translate(178 231) scale(.93)"/>
+  <path fill="#30263b" d="M117 206H150V280H117Z"/>
+  <path fill="#a04f36" d="M121 211H146V278H121Z"/>
+  <path fill="url(#glass)" d="M124 215H143V239H124Z"/>
+  <circle fill="#ffd985" cx="125" cy="253" r="2"/>
+  <path d="m26 186 96-104 146-2 93 98-128 14-104-89-91 96Z" fill="#352c46" stroke="#33233b" stroke-width="5" stroke-linejoin="round"/>
+  <path d="m27 183 101-99 107 104M127 95l-92 95m99-99 95 98" fill="none" stroke="#a75c46" stroke-width="6"/>
+  <path d="M24 185C5 178 37 160 42 148Q54 128 78 115Q85 97 108 88Q118 71 155 79Q189 66 205 75Q244 66 276 77L310 105Q329 110 334 132Q367 149 364 172C359 185 340 170 324 181Q312 185 304 181Q270 193 258 185C244 194 226 188 213 173L126 96 73 144Q64 158 49 161Q37 183 24 185Z" fill="url(#roof)"/>
+  <path d="M127 94Q150 95 173 85L235 83 165 80 124 84ZM195 127Q231 123 248 129T321 126L256 121Z" fill="#fff5e7"/>
+  <path d="M236 104V61H272V111L255 115Z" fill="#974944"/>
+  <path d="M256 66H272V111L256 114Z" fill="#692f3f"/>
+  <path d="M231 60H277V72H231Z" fill="#47304a"/>
+  <path d="M229 64Q224 51 242 52Q280 46 280 61L259 65Q247 61 229 64ZM221 104Q230 96 253 105Q279 103 287 114Q264 109 250 115Z" fill="#f9eeee"/>
+  <use href="#lights" transform="translate(51 181) scale(1.07 1)"/>
+  <use href="#lights" transform="translate(132 181) scale(1.07 1)"/>
+  <use href="#lights" transform="translate(216 188) rotate(-6) scale(.9 .85)"/>
+  <use href="#lights" transform="translate(284 181) rotate(-6) scale(.86 .9)"/>
+  <path fill="#eff4ff" d="M19 267Q55 246 92 264L120 279Q95 275 55 278ZM181 279Q213 254 257 264Q291 241 356 252L375 263Q320 259 273 273Z"/>
+  <path fill="#ffe5ba" opacity=".7" d="M116 277H152L183 295 75 288Z"/>
+</svg>
